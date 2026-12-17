@@ -89,7 +89,7 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 <div>
 <p class="ar" lang="ar" dir="rtl">عامر حسن</p>
 <h1>Aamir Hassan</h1>
-<p class="lead">IT &amp; Cybersecurity Engineer and Full-Stack Developer building reliable systems and digital products in Saudi Arabia.</p>
+<p class="lead">IT professional building reliable systems, automating the boring parts, and supporting teams in Saudi Arabia.</p>
 <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
 </div>
 <div class="term" aria-label="Terminal intro"><div class="bar"><i></i><i></i><i></i></div><pre id="t"></pre></div>
@@ -99,7 +99,7 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 <div class="about">
 <div>
 <p>I work in the Information Technology department, where I keep infrastructure running, solve user problems quickly, and turn repeated tasks into scripts and small tools.</p>
-<p>I work at Daym Omrania DOC in Riyadh, Saudi Arabia, and previously worked at Lenovo in India. I like clear documentation, simple systems and fixing the root cause.</p>
+<p>I moved to Saudi Arabia recently and I'm learning from a new team, a new market and a new city. I like clear documentation, simple systems and fixing the root cause.</p>
 </div>
 <div class="stats" id="stats"></div>
 </div></section>
@@ -115,7 +115,7 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 <section id="contact"><h2>Let's work together</h2>
 <p style="max-width:52ch;color:var(--muted);margin-top:0">Open to IT projects, automation work and collaboration. Pick whichever channel suits you.</p>
 <div class="contact">
-<a class="btn p" href="https://github.com/iaamirbhat">Contact me</a>
+<a class="btn p" href="https://wa.me/966553061535">WhatsApp</a>
 <a class="btn" href="https://github.com/iaamirbhat">GitHub</a>
 <a class="btn" href="https://www.instagram.com/iaamirbhat/">Instagram</a>
 </div></section>
@@ -124,8 +124,12 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 
 <script>
 /* ===== EDIT YOUR CONTENT HERE ===== */
-const stats=[["2025","Career started"],["2","Employers"],["9","Featured projects"],["BCA","Education"]];
-const skills=[["Py","Python",null,"#3776AB"],["JS","JavaScript",null,"#E5B800"],["Git","Git and GitHub",null,"#F05033"],["Lx","Linux",null,"#2D2D2D"],["Win","Windows Server",null,"#0078D4"],["Net","Networking",null,"#00897B"],["SQL","MySQL",null,"#8E44AD"],["NAS","QNAP NAS",null,"#0055A5"],["Sec","Cybersecurity",null,"#C0392B"],["AD","Active Directory",null,"#2671BE"],["Mig","Data migration",null,"#16A085"],["Doc","Backup and recovery",null,"#5D6D7E"]];
+const stats=[["2025","Career started"],["2","Employers"],["9","Featured projects"],["2024","BCA graduation"]];
+const skills=[
+["Py","Python",85,"#3776AB"],["JS","JavaScript",75,"#E5B800"],["Git","Git and GitHub",85,"#F05033"],
+["Lx","Linux",80,"#2D2D2D"],["Win","Windows Server",85,"#0078D4"],["Net","Networking",80,"#00897B"],
+["SQL","SQL",70,"#8E44AD"],["Cl","Hostinger",65,"#FF9900"],["Sec","Cybersecurity",70,"#C0392B"],
+["PS","PowerShell",80,"#2671BE"],["Hlp","IT support",90,"#16A085"],["Doc","Documentation",85,"#5D6D7E"],["NAS","QNAP NAS",85,"#0055A5"],["AD","Active Directory",85,"#0078D4"],["PHP","PHP",75,"#777BB4"],["React","React",75,"#087EA4"],["Next","Next.js",75,"#222222"],["Node","Node.js",75,"#339933"],["DNS","DNS and DHCP",80,"#00897B"],["Bkp","Backup and migration",85,"#5D6D7E"]];
 const projects=[{"t":"DAYM Omrania Website","d":"Bilingual construction portfolio, project management CMS and optimized media","c":["Websites"],"s":["Development / maintenance"],"u":"https://daym.sa/"},{"t":"Rosewood","d":"Bilingual corporate website with project galleries and administration","c":["Websites"],"s":["Prototype"],"u":"https://rosewood.sa/"},{"t":"CloudIVO","d":"Digital commerce, web hosting and domain management","c":["Commerce"],"s":["In development"],"u":"https://cloudivo.in/"},{"t":"DAYM Mail AI","d":"Outlook-inspired email workspace with planned AI assistance","c":["Applications"],"s":["Paused prototype"],"u":""},{"t":"Nflix","d":"Streaming platform and live broadcast studio prototype","c":["Applications"],"s":["In development"],"u":"https://nflix.fun/"},{"t":"ZuvKart","d":"Hyperlocal e-commerce and delivery marketplace for Kashmir","c":["Commerce"],"s":["Interactive prototype"],"u":""},{"t":"NusukKeyManager","d":"Swift-based referral-link management project","c":["Applications"],"s":["Project"],"u":""},{"t":"School LMS","d":"Proposed K–10 learning management and school administration platform","c":["Websites"],"s":["Planned"],"u":""},{"t":"Personal Portfolio","d":"Professional portfolio and resume website","c":["Websites"],"s":["Published"],"u":"https://iaamirbhat.github.io/"}];
 const jobs=[["IT & Cybersecurity Engineer","Daym Omrania DOC · Riyadh, Saudi Arabia","28 July 2026 – Present","Windows Server, Active Directory, QNAP NAS, data migration, backup, networking, VoIP, cybersecurity and corporate websites."],["Technical System Engineer","Lenovo · Head Office: Bengaluru, Karnataka, India","13 January 2025 – 29 June 2026","Hardware and software diagnostics, operating systems, drivers, firmware and technical support."],["Education","Islamia College of Science & Commerce, Srinagar","2024","Bachelor of Computer Applications (BCA)."]];
 const lines=["$ whoami","<span class='k'>aamir-hassan</span>","$ cat role.txt","IT & Cybersecurity Engineer","$ ls projects/","DAYM  CloudIVO  Nflix  ZuvKart","$ "];
@@ -133,7 +137,7 @@ const lines=["$ whoami","<span class='k'>aamir-hassan</span>","$ cat role.txt","
 const $=s=>document.querySelector(s);
 $("#yr").textContent=new Date().getFullYear();
 $("#stats").innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
-$("#skillGrid").innerHTML=skills.map(s=>`<div class="skill"><div class="logo" style="background:${s[3]}" aria-hidden="true">${s[0]}</div><div>${s[1]}<br><small>Technical skill</small></div><div class="meter"><i style="width:0%"></i></div></div>`).join("");
+$("#skillGrid").innerHTML=skills.map(s=>`<div class="skill"><div class="logo" style="background:${s[3]}" aria-hidden="true">${s[0]}</div><div>${s[1]}<br><small>Self-assessment pending</small></div><div class="meter"><i style="width:0%"></i></div></div>`).join("");
 $("#exp").innerHTML=jobs.map(j=>`<li><h3>${j[0]}</h3><em>${j[1]} · ${j[2]}</em><p>${j[3]}</p></li>`).join("");
 const cats=["All",...new Set(projects.flatMap(p=>p.c))];let cur="All";
 function draw(){
