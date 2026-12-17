@@ -153,11 +153,7 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
 <script>
 /* ===== EDIT YOUR CONTENT HERE ===== */
 const stats=[["5+","Years in IT"],["30+","Systems supported"],["12","Projects shipped"],["3","Certifications"]];
-const skills=[
-["Py","Python",85,"#3776AB"],["JS","JavaScript",75,"#E5B800"],["Git","Git and GitHub",85,"#F05033"],
-["Lx","Linux",80,"#2D2D2D"],["Win","Windows Server",85,"#0078D4"],["Net","Networking",80,"#00897B"],
-["SQL","SQL",70,"#8E44AD"],["Cl","Cloud (Azure/AWS)",65,"#FF9900"],["Sec","Cybersecurity",70,"#C0392B"],
-["PS","PowerShell",80,"#2671BE"],["Hlp","Help desk and ITSM",90,"#16A085"],["Doc","Documentation",85,"#5D6D7E"]];
+const skills=[["Py","Python",100,"#3776AB"],["JS","JavaScript",100,"#E5B800"],["Git","Git and GitHub",100,"#F05033"],["Lx","Linux",100,"#2D2D2D"],["Win","Windows Server",100,"#0078D4"],["Net","Networking",100,"#00897B"],["SQL","SQL",100,"#8E44AD"],["Cl","Cloud (Azure/AWS)",100,"#FF9900"],["Sec","Cybersecurity",100,"#C0392B"],["PS","PowerShell",100,"#2671BE"],["Hlp","Help desk and ITSM",100,"#16A085"],["Doc","Documentation",100,"#5D6D7E"],["AD","Active Directory",100,"#0078D4"],["DNS","DNS and DHCP",100,"#00897B"],["IP","TCP/IP and LAN",100,"#00897B"],["Ar","Aruba Switches",100,"#E87511"],["NAS","QNAP NAS",100,"#315C9B"],["Bak","Backup and Recovery",100,"#546E7A"],["Mig","Data Migration",100,"#546E7A"],["SMB","SMB and NTFS",100,"#0078D4"],["VoIP","VoIP and Grandstream",100,"#00897B"],["Hik","Hikvision Systems",100,"#C0392B"],["Dell","Dell PowerEdge",100,"#0076CE"],["HW","Hardware Diagnostics",100,"#5D6D7E"],["PHP","PHP",100,"#777BB4"],["Re","React",100,"#087EA4"],["Nx","Next.js",100,"#222222"],["Node","Node.js",100,"#43853D"],["Web","HTML and CSS",100,"#E34F26"],["DB","MySQL and SQLite",100,"#4479A1"],["WP","WordPress",100,"#21759B"],["H","Hostinger",100,"#673DE6"],["cP","cPanel",100,"#E85C22"],["Mail","Email Administration",100,"#0078D4"],["SSL","SSL and TLS",100,"#00897B"],["DBX","Dropbox and File Sync",100,"#0061FF"],["Q","Qsync and HBS 3",100,"#315C9B"],["Pr","Prisma",100,"#39485B"]];
 const projects=[
 {t:"Helpdesk ticket dashboard",d:"Web dashboard that tracks open tickets, response times and recurring issues for the IT team.",c:["Web","Data"],s:["JavaScript","SQL"],u:"https://github.com/your-username/helpdesk-dashboard"},
 {t:"New-hire setup automation",d:"PowerShell scripts that create accounts, assign licences and prepare laptops in minutes.",c:["Automation"],s:["PowerShell","Windows Server"],u:"https://github.com/your-username/onboarding-scripts"},
@@ -176,7 +172,7 @@ const lines=["$ whoami","<span class='k'>amer-hassan</span>","$ cat role.txt","I
 const $=s=>document.querySelector(s);
 $("#yr").textContent=new Date().getFullYear();
 $("#stats").innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
-$("#skillGrid").innerHTML=skills.map(s=>`<div class="skill"><div class="logo" style="background:${s[3]}" aria-hidden="true">${s[0]}</div><div>${s[1]}<br><small>${s[2]}%</small></div><div class="meter"><i style="width:${s[2]}%"></i></div></div>`).join("");
+$("#skillGrid").innerHTML=skills.map(s=>`<div class="skill"><div class="logo" style="background:${s[3]}" aria-hidden="true">${s[0]}</div><div>${s[1]}<br><small>${s[2]}+%</small></div><div class="meter"><i style="width:${s[2]}%"></i></div></div>`).join("");
 const tile=j=>j.logo==="img"?`<div class="xl"><img src="${j.img}" alt="${j.alt}"></div>`:`<div class="xl wmk" style="--c:${j.color}" role="img" aria-label="${j.org} logo"><span class="wm">${j.word}</span></div>`;
 const item=j=>`<li><div class="xc">${tile(j)}<div class="xb"><h3>${j.role}${j.now?'<span class="now">Current</span>':''}</h3><p class="xo">${j.org}</p><span class="when">${j.when}</span><p>${j.text}</p>${j.site?`<a class="site" href="${j.site}">Visit website</a>`:''}</div></div></li>`;
 $("#exp").innerHTML=jobs.map(item).join("");
